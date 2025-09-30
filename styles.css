@@ -1,0 +1,134 @@
+/* Creado por Cristal - 30/09/2025 */
+
+/* ======== Parte 1: Fondo general ======== */
+body {
+  background: #fffafc; /* rosado pastel muy suave */
+  font-family: "Poppins", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* ======== Encabezado ======== */
+#encabezado-principal {
+  text-align: center;
+  color: #d81b60; /* rosa fuerte */
+  font-size: 40px;
+  margin: 60px 0 20px;
+  font-weight: 700;
+}
+
+/* ======== Menú de navegación ======== */
+.menu-navegacion {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #f8bbd0; /* rosa pastel */
+  padding: 12px 0;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.menu-navegacion a {
+  text-decoration: none;
+  color: #6a1b9a; /* morado elegante */
+  margin: 0 20px;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.menu-navegacion a:hover {
+  color: #fdd835; /* amarillo pastel al pasar */
+}
+
+/* ======== Contenido principal ======== */
+main {
+  padding: 100px 20px 40px; /* padding para no chocar con menú fijo */
+  text-align: center;
+}
+
+h2 {
+  color: #ad1457; /* rosa oscuro */
+  margin-bottom: 15px;
+}
+
+/* Texto destacado */
+.destacado {
+  font-weight: bold;
+  background-color: #fff176; /* amarillo pastel */
+  padding: 3px 6px;
+  border-radius: 4px;
+}
+
+/* ======== Tarjetas ======== */
+.tarjeta-destino {
+  border: 2px solid #f48fb1; /* borde rosa suave */
+  padding: 16px;
+  margin: 30px auto;
+  width: 90%;
+  max-width: 1000px;
+  background-color: #ffffff;
+  position: relative;
+  box-shadow: 0 4px 10px rgba(216, 27, 96, 0.15);
+  border-radius: 12px;
+  text-align: left;
+}
+
+/* Imagen dentro de la tarjeta */
+.tarjeta-destino img {
+  float: left;
+  margin-right: 15px;
+  border-radius: 10px;
+}
+
+/* Etiqueta "Nuevo" */
+.etiqueta-nuevo {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #f06292; /* rosa más fuerte */
+  color: white;
+  padding: 6px 12px;
+  font-size: 13px;
+  border-radius: 20px;
+  font-weight: bold;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* ======== Pie de página ======== */
+.pie-de-pagina {
+  background-color: #f8bbd0; /* rosa pastel */
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  margin-top: 40px;
+  color: #6a1b9a;
+}
+
+/* ======== Responsivo ======== */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 600px) {
+  #encabezado-principal {
+    font-size: 26px;
+  }
+
+  .tarjeta-destino {
+    width: 95%;
+    text-align: center;
+  }
+
+  .tarjeta-destino img {
+    float: none;
+    margin: 0 auto 15px;
+    display: block;
+  }
+
+  .menu-navegacion a {
+    display: block;
+    margin: 10px 0;
+  }
+}
